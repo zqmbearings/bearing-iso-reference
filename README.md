@@ -118,3 +118,11 @@ Formulas and sample catalog parameters are published under the MIT License for e
 - **Flagship Homepage Bearing & Fit Reference CSV (`data/flagship_homepage_models_v31.csv`)**:
   - Curated 13-model heavy-duty benchmark table (`29488 EM`, `23064 CA/W33`, `24164 CA/W33`, [`FCD5678275` (`280×390×275 mm`, `Fw = 308 mm`, SKF `BC4-0100 / 314719C` nominal reference)](https://www.zqmbearings.com/products/fcd5678275/), `FCDP5678275/YA3`, `QJF1058MB / 116756`, `23264 CA/W33`, `24056 CA/W33`, `7330BM`, `NU2330EM`, `29434`, `32244`, `NN3030K`) pairing verified ISO ratings with recommended ISO 286 mounting fits and direct product URLs.
 - **Open Hugging Face Dataset Mirror**: [zqm1/heavy-duty-industrial-bearings-iso-reference](https://huggingface.co/datasets/zqm1/heavy-duty-industrial-bearings-iso-reference) · **Substack Engineering Brief**: [zqmbearings.substack.com](https://zqmbearings.substack.com/p/heavy-bearing-engineering-brief-01)
+
+## v3.2.0 — Four-Row Rolling Mill Matrix Batch 2 (8 Catalog-Verified FC Models)
+
+- **Dataset**: [`data/four_row_rolling_mill_batch2_v32.csv`](data/four_row_rolling_mill_batch2_v32.csv) — 8 Fig. 1 solid brass-cage four-row cylindrical roller rolling-mill bearings (`d = 150–320 mm`, `Cr = 965–2,620 kN`, `C0r = 1,810–5,840 kN`): [FC3046156](https://www.zqmbearings.com/products/fc3046156/), [FC3852168](https://www.zqmbearings.com/products/fc3852168/), [FC4054170](https://www.zqmbearings.com/products/fc4054170/), [FC4668260](https://www.zqmbearings.com/products/fc4668260/), [FC5070220](https://www.zqmbearings.com/products/fc5070220/), [FC5374234](https://www.zqmbearings.com/products/fc5374234/), [FC5476230](https://www.zqmbearings.com/products/fc5476230/), and [FC6490240](https://www.zqmbearings.com/products/fc6490240/).
+- **Engineering Guides**:
+  - [Four-Row Rolling Mill Bearing Radial Clearance (C3 vs C4) & Roll-Neck Thermal Compensation](https://www.zqmbearings.com/blog/mill-bearing-clearance/)
+  - [FCD Brass Cage vs FCDP Pin-Type Cage: Heavy-Duty Rolling Mill Load Life & Lubrication](https://www.zqmbearings.com/blog/fcd-vs-fcdp-bearings/)
+- **Interactive Browser Calculators**: [ZQM Bearing Engineering Tools](https://www.zqmbearings.com/tools/)
